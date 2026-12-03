@@ -25,8 +25,8 @@
 "d": "2026-11-11"
 },
 "artigos": {
-"h": "7bc987fc62615cf2",
-"d": "2026-11-25"
+"h": "2128c330562e18e1",
+"d": "2026-12-02"
 },
 "atuacao/execucao-fiscal": {
 "h": "74abbb2eeec23354",
@@ -41,12 +41,12 @@
 "d": "2026-11-25"
 },
 "atuacao/creditos-tributarios-e-precatorios": {
-"h": "4d5f6534f70b2bb0",
-"d": "2026-11-11"
+"h": "84839cb2418440bd",
+"d": "2026-12-02"
 },
 "dr-wesley-silva-correia": {
-"h": "1b38226b0b5ac7dd",
-"d": "2026-11-25"
+"h": "93ffc996c991dea7",
+"d": "2026-12-02"
 },
 "contato": {
 "h": "319790fe131c340d",
@@ -99,5 +99,10 @@
 "eixo/004": {
 "h": "1b39b90d23c0981d",
 "d": "2026-12-02"
+},
+"artigos/cessao-de-precatorio-resolucao-cnj-705": {
+"h": "",
+"d": "2026-12-02",
+"fixa": true
 }
 }
