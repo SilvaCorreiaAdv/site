@@ -5,8 +5,8 @@
 "fixa": true
 },
 "": {
-"h": "e59c4e16abd49bb9",
-"d": "2026-12-04"
+"h": "f9abac3a79464921",
+"d": "2026-12-08"
 },
 "eixo": {
 "h": "191f32c2a02ad141",
@@ -21,36 +21,36 @@
 "d": "2026-12-04"
 },
 "atuacao": {
-"h": "781c7e3c897314b3",
-"d": "2026-11-11"
+"h": "6c7cffa38de2a538",
+"d": "2026-12-08"
 },
 "artigos": {
 "h": "12e7eab043933235",
 "d": "2026-12-02"
 },
 "atuacao/execucao-fiscal": {
-"h": "74abbb2eeec23354",
-"d": "2026-11-25"
+"h": "a4390bfcc9e2341c",
+"d": "2026-12-08"
 },
 "atuacao/transacao-tributaria": {
-"h": "a916a91c23c314e2",
-"d": "2026-12-02"
+"h": "ea2479d388f55e48",
+"d": "2026-12-08"
 },
 "atuacao/planejamento-tributario": {
-"h": "82a43a473f12c1d0",
-"d": "2026-11-25"
+"h": "824f5dba820f284b",
+"d": "2026-12-08"
 },
 "atuacao/creditos-tributarios-e-precatorios": {
 "h": "84839cb2418440bd",
 "d": "2026-12-02"
 },
 "dr-wesley-silva-correia": {
-"h": "f961cd72cfc84a93",
-"d": "2026-12-02"
+"h": "aab46e8832bbbeb2",
+"d": "2026-12-08"
 },
 "contato": {
-"h": "319790fe131c340d",
-"d": "2026-11-11"
+"h": "7f45b926fab37a22",
+"d": "2026-12-08"
 },
 "eixo/precedente-01": {
 "h": "195261dc0200ea6e",
@@ -109,5 +109,29 @@
 "h": "",
 "d": "2026-12-02",
 "fixa": true
+},
+"atuacao/bloqueio-de-conta-e-penhora": {
+"h": "61b4f04d3526c55f",
+"d": "2026-12-08"
+},
+"atuacao/defesa-do-socio": {
+"h": "5318752d27430a48",
+"d": "2026-12-08"
+},
+"atuacao/certidao-de-regularidade-fiscal": {
+"h": "a16134eb7e2fb0f2",
+"d": "2026-12-08"
+},
+"atuacao/defesa-em-auto-de-infracao": {
+"h": "acb87f828b7edbff",
+"d": "2026-12-08"
+},
+"atuacao/assessoria-tributaria-para-empresas": {
+"h": "a0f01ee6168ad5f2",
+"d": "2026-12-08"
+},
+"divida-tributaria-em-guarulhos": {
+"h": "cd75197e8c3b600f",
+"d": "2026-12-08"
 }
 }
