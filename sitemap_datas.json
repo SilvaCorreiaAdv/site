@@ -5,8 +5,8 @@
 "fixa": true
 },
 "": {
-"h": "f9abac3a79464921",
-"d": "2026-12-08"
+"h": "b74711c65e23decb",
+"d": "2026-12-09"
 },
 "eixo": {
 "h": "191f32c2a02ad141",
@@ -25,16 +25,16 @@
 "d": "2026-12-08"
 },
 "artigos": {
-"h": "12e7eab043933235",
-"d": "2026-12-02"
+"h": "aec655fc9108c727",
+"d": "2026-12-09"
 },
 "atuacao/execucao-fiscal": {
 "h": "a4390bfcc9e2341c",
 "d": "2026-12-08"
 },
 "atuacao/transacao-tributaria": {
-"h": "ea2479d388f55e48",
-"d": "2026-12-08"
+"h": "da7fc859f4fee528",
+"d": "2026-12-09"
 },
 "atuacao/planejamento-tributario": {
 "h": "824f5dba820f284b",
@@ -45,8 +45,8 @@
 "d": "2026-12-02"
 },
 "dr-wesley-silva-correia": {
-"h": "aab46e8832bbbeb2",
-"d": "2026-12-08"
+"h": "4f87e8567e311e42",
+"d": "2026-12-09"
 },
 "contato": {
 "h": "7f45b926fab37a22",
@@ -133,5 +133,10 @@
 "divida-tributaria-em-guarulhos": {
 "h": "cd75197e8c3b600f",
 "d": "2026-12-08"
+},
+"artigos/protesto-certidao-divida-ativa-o-que-fazer": {
+"h": "",
+"d": "2026-12-09",
+"fixa": true
 }
 }
