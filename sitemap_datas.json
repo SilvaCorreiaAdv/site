@@ -5,7 +5,7 @@
 "fixa": true
 },
 "": {
-"h": "6a3b1622bdf6f870",
+"h": "c0705f6c08a7f1f7",
 "d": "2026-12-16"
 },
 "eixo": {
@@ -25,8 +25,8 @@
 "d": "2026-12-14"
 },
 "artigos": {
-"h": "aec655fc9108c727",
-"d": "2026-12-09"
+"h": "fb8c1698c54c6041",
+"d": "2026-12-16"
 },
 "atuacao/execucao-fiscal": {
 "h": "a4390bfcc9e2341c",
@@ -37,16 +37,16 @@
 "d": "2026-12-09"
 },
 "atuacao/planejamento-tributario": {
-"h": "824f5dba820f284b",
-"d": "2026-12-08"
+"h": "84557d3843bfac51",
+"d": "2026-12-16"
 },
 "atuacao/creditos-tributarios-e-precatorios": {
 "h": "84839cb2418440bd",
 "d": "2026-12-02"
 },
 "dr-wesley-silva-correia": {
-"h": "23899be98f264ad8",
-"d": "2026-12-14"
+"h": "12f0aa8155146e52",
+"d": "2026-12-16"
 },
 "contato": {
 "h": "7f45b926fab37a22",
@@ -150,5 +150,10 @@
 "atuacao/pis-cofins-monofasico-simples-nacional": {
 "h": "cb763a5a962c9bb8",
 "d": "2026-12-14"
+},
+"artigos/ibs-cbs-base-de-calculo-icms-2027-sao-paulo": {
+"h": "",
+"d": "2026-12-16",
+"fixa": true
 }
 }
